@@ -1,7 +1,8 @@
 # Gitbot
 
-Gitbot posts disclosed GitHub issue and pull request comments through a GitHub App without exposing the App private key to the local CLI.
+Gitbot posts disclosed GitHub issue and pull request comments through a GitHub
+App without exposing the App private key to the local CLI.
 
-- [Installation](Installation)
-- [Security](Security)
-- [Contributing](Contributing)
+- [Installation](Installation.md)
+- [Security](Security.md)
+- [Contributing](Contributing.md)
