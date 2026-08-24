@@ -1,6 +1,6 @@
 # Installation
 
-Install the [Gitbot GitHub App](https://github.com/apps/pulkit-gitbot) on the
+Install the [Pukbot GitHub App](https://github.com/apps/pukbot) on the
 repositories where comments may be posted. Select only the repositories that
 need access.
 
@@ -14,4 +14,13 @@ Windows PowerShell:
 
 Cargo:
 
-    cargo install gitbot --locked
+    cargo install pukbot --locked
+
+Verify the installation and install completions for the current shell:
+
+    pukbot --version
+    pukbot completions --install
+
+Check for a release update without replacing the executable:
+
+    pukbot update --check
